@@ -3,6 +3,15 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Overlay
+PRODUCT_PACKAGES += \
+    ApertureOverlayAurore \
+    FrameworkOverlayAurore \
+    NfcOverlayAurore \
+    SettingsProviderOverlayAurore \
+    SystemUIOverlayAurore \
+    WifiOverlayAurore
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

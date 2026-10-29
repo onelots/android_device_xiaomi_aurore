@@ -12,6 +12,10 @@ PRODUCT_PACKAGES += \
     SystemUIOverlayAurore \
     WifiOverlayAurore
 
+# Region
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/properties/build_CN.prop:$(TARGET_COPY_OUT_ODM)/etc/build_CN.prop
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

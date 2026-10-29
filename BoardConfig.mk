@@ -8,6 +8,9 @@ DEVICE_PATH := device/xiaomi/aurore
 # Include the common OEM chipset BoardConfig.
 include device/xiaomi/sm8650-common/BoardConfigCommon.mk
 
+# Assert
+TARGET_OTA_ASSERT_DEVICE := aurore,aurora
+
 # Kernel Modules
 MODULE_LISTS_PATH := $(DEVICE_PATH)/modules
 BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(MODULE_LISTS_PATH)/modules.load.system_dlkm))

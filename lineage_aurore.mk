@@ -17,7 +17,12 @@ PRODUCT_NAME := lineage_aurore
 PRODUCT_DEVICE := aurore
 PRODUCT_MANUFACTURER := xiaomi
 PRODUCT_BRAND := xiaomi
-PRODUCT_MODEL := aurore
+PRODUCT_MODEL := 24030PN60G
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    DeviceProduct=aurora
+    BuildDesc="aurora_global-user 16 BP2A.250605.031.A3 OS3.0.305.0.WNAMIXM release-keys" \
+    BuildFingerprint=Xiaomi/aurora_global/aurora:16/BP2A.250605.031.A3/OS3.0.305.0.WNAMIXM:user/release-keys \
+    DeviceName=aurora \
+    DeviceProduct=aurora_global \
+    SystemDevice=aurora \
+    SystemName=aurora_global

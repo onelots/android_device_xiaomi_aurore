@@ -24,6 +24,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# Surge T1
+PRODUCT_PACKAGES += \
+    T1Tuner
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/xiaomi/sm8650-common/common.mk)
 

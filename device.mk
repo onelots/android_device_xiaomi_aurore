@@ -7,6 +7,10 @@
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/synaptics_tcm_touch.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/synaptics_tcm_touch.idc
 
+# Init
+PRODUCT_PACKAGES += \
+    init.aurore.rc
+
 # Overlay
 PRODUCT_PACKAGES += \
     ApertureOverlayAurore \

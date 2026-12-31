@@ -5,8 +5,8 @@
 odm/etc/acdbdata/Forte/Forte_acdb_cal.acdb
 odm/etc/acdbdata/Forte/Forte_workspaceFileXml.qwsp
 odm/etc/acdbdata/Mi/Ext_fixed.eai
-odm/etc/acdbdata/Mi/Mi_acdb_cal.acdb
-odm/etc/acdbdata/Mi/Mi_workspaceFileXml.qwsp
+odm/etc/acdbdata/Mi/Mi_acdb_cal.acdb:odm/etc/acdbdata/Mi_acdb_cal.acdb
+odm/etc/acdbdata/Mi/Mi_workspaceFileXml.qwsp:odm/etc/acdbdata/Mi_workspaceFileXml.qwsp
 odm/etc/acdbdata/Mi/model_eai_int8_8650_3blocks_00924000_xjm.eai
 odm/etc/acdbdata/Mi/testsig84k_eai_enpu4_int8_8bit.eai
 
@@ -42,7 +42,7 @@ odm/etc/audio/rcv_seal.wav
 odm/etc/audio/rcv_seal_arithmetic.wav
 odm/etc/audio/sku_pineapple/mixer_paths_overlay_static.xml
 odm/etc/audio/sku_pineapple/mixer_paths_pineapple_mtp.xml
-odm/etc/audio/sku_pineapple/resourcemanager_pineapple_mtp.xml
+odm/etc/audio/sku_pineapple/resourcemanager_pineapple_mtp.xml:odm/etc/resourcemanager.xml
 odm/etc/audio/spk.wav
 odm/etc/audio/test.wav
 odm/etc/audio/top_spk.wav
